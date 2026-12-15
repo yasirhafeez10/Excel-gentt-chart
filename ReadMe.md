@@ -1,6 +1,6 @@
 # Gantt Chart - Excel Source
 
-**Repository file:** `107b09a5-ff47-4e3f-8509-bf791dc474cb.xlsx`  
+**Repository file:** `Gantt Chart In Excel.xlsx`
 **Primary sheet:** `Sheet1`
 
 ## Overview
